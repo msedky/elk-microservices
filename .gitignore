@@ -1,0 +1,41 @@
+# Compiled
+target/
+*.class
+*.jar
+*.war
+
+# Maven
+.mvn/
+mvn.cmd
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Docker volumes (if mounted locally)
+postgres_data/
+es_data/
+
+# Environment
+.env
+*.env.local
+
+# Spring Boot
+spring-shell.log
